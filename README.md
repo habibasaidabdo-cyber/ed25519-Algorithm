@@ -110,6 +110,7 @@ $$s \cdot G = (r + h \cdot sk) \cdot G = r \cdot G + h \cdot (sk \cdot G) = R + 
 ed25519-CIPHER/
 ├── README.md
 ├── assets/
+    ├── laptop.jpg
     ├── phase1and2.gif                   # Phase 1 & 2: Setup and Signing diagram
     ├── phase3.gif                       # Phase 3: Delivery & MITM simulation diagram
     └── phase4.gif                       # Phase 4: Verification diagram
