@@ -130,10 +130,9 @@ python gui.py
 
 ---
 
-## Sources
+## 📚 References, Papers & Protocols
 
-### Protocols & Standards
-- **RFC 8032** — [Edwards-Curve Digital Signature Algorithm (EdDSA)](https://datatracker.ietf.org/doc/html/rfc8032)
-
-### Research Papers
-- **Bernstein et al.** — [High-Speed High-Security Signatures (Ed25519)](https://troll.iis.sinica.edu.tw/by-publ/recent/ed25519.pdf)
+- **Original Ed25519 Paper:** Bernstein, D. J., Duif, N., Lange, T., Schwabe, P., & Yang, B.-Y. (2012). *High-speed high-security signatures.* Journal of Cryptographic Engineering. [PDF](https://ed25519.cr.yp.to/ed25519-20110926.pdf)
+- **IETF Standard Protocol:** Josefsson, S., & Liusvaara, I. (2017). *RFC 8032: Edwards-Curve Digital Signature Algorithm (EdDSA).* [IETF RFC 8032](https://datatracker.ietf.org/doc/html/rfc8032)
+- **Curve25519 Paper:** Bernstein, D. J. (2006). *Curve25519: new Diffie-Hellman speed records.* [cr.yp.to](https://cr.yp.to/ecdh.html)
+- **Twisted Edwards Curves:** Bernstein, D. J., Birkner, P., Joye, M., Lange, T., & Peters, C. (2008). *Twisted Edwards Curves.* AFRICACRYPT 2008. [ePrint 2008/013](https://eprint.iacr.org/2008/013)
