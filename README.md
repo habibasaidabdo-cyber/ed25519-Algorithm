@@ -35,13 +35,13 @@ ed25519-CIPHER/
     ├── phase3.gif                       # Phase 3: Delivery & MITM simulation diagram
     └── phase4.gif                       # Phase 4: Verification diagram
 ├── ed25519_Algorithm
-   ├── add_points.py                        # Twisted Edwards point addition
-   ├── apply_double_and_add_method.py       # Double-and-add scalar multiplication
-   ├── encoding_hashing.py                  # UTF-8 encoding and SHA-256 hashing
-   ├── gui.py                               # Tkinter MITM simulator interface
-   ├── parameters.py                        # Curve constants (p, a, d, G, L)
-   ├── signeture.py                         # Ed25519 signature generation (R, s)
-   └── verification.py                      # Ed25519 signature verification
+    ├── add_points.py                        # Twisted Edwards point addition
+    ├── apply_double_and_add_method.py       # Double-and-add scalar multiplication
+    ├── encoding_hashing.py                  # UTF-8 encoding and SHA-256 hashing
+    ├── gui.py                               # Tkinter MITM simulator interface
+    ├── parameters.py                        # Curve constants (p, a, d, G, L)
+    ├── signeture.py                         # Ed25519 signature generation (R, s)
+    └── verification.py                      # Ed25519 signature verification
 ```
 
 | File | Purpose |
