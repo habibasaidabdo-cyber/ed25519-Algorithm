@@ -27,16 +27,31 @@ Ed25519 digital signature lab from scratch in Python with an interactive MITM si
 ---
 
 ## Project Structure
+```text
+ed25519-CIPHER/
+├── README.md
+├── assets/
+│   ├── phase1and2.gif                   # Phase 1 & 2: Setup and Signing diagram
+│   ├── phase3.gif                       # Phase 3: Delivery & MITM simulation diagram
+│   └── phase4.gif                       # Phase 4: Verification diagram
+├── add_points.py                        # Twisted Edwards point addition
+├── apply_double_and_add_method.py       # Double-and-add scalar multiplication
+├── encoding_hashing.py                  # UTF-8 encoding and SHA-256 hashing
+├── gui.py                               # Tkinter MITM simulator interface
+├── parameters.py                        # Curve constants (p, a, d, G, L)
+├── signeture.py                         # Ed25519 signature generation (R, s)
+└── verification.py                      # Ed25519 signature verification
+```
 
-| File | Description |
+| File | Purpose |
 | :--- | :--- |
-| `parameters.py` | Defines the Twisted Edwards curve constants ($p = 2^{255}-19$, $a = -1$, $d$, base point $G$, and group order $L$) |
-| `add_points.py` | Implements Twisted Edwards point addition with curve assertion |
-| `apply_double_and_add_method.py` | Implements double-and-add scalar multiplication |
-| `encoding_hashing.py` | Handles UTF-8 to integer encoding and SHA-256 hashing |
-| `signeture.py` | Generates signature pair $(R, s)$ from message, private key, and public key |
-| `verification.py` | Verifies signature validity by checking $s \cdot G == R + h \cdot A$ |
-| `gui.py` | Interactive Tkinter simulator with Sender, Hacker (MITM), and Receiver |
+| `gui.py` | Tkinter MITM simulator interface |
+| `parameters.py` | Defines Twisted Edwards curve constants ($p = 2^{255}-19$, $a = -1$, $d$, $G$, $L$) |
+| `add_points.py` | Twisted Edwards point addition with curve assertion |
+| `apply_double_and_add_method.py` | Double-and-add scalar multiplication |
+| `encoding_hashing.py` | UTF-8 to integer encoding and SHA-256 hashing |
+| `signeture.py` | Ed25519 signature generation $(R, s)$ |
+| `verification.py` | Ed25519 signature verification ($s \cdot G == R + h \cdot A$) |
 
 ---
 
