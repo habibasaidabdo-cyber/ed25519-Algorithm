@@ -37,7 +37,49 @@ A from-scratch implementation and visual network simulator of the **Ed25519 Digi
 ![Phase 4: Verification](assets/phase4.gif)
 
 ---
+###  Ed25519 Cryptography Pipeline
+This flowchart maps the exact execution pipeline across your Python modules—from curve parameters down to point addition and verification.
 
+```mermaid
+flowchart LR
+    subgraph Params ["1. Curve Parameters (parameters.py)"]
+        P1["Prime Field p = 2²⁵⁵ - 19"]
+        P2["Twisted Edwards: ax² + y² = 1 + dx²y²"]
+        P3["Base Point G & Group Order L"]
+    end
+
+    subgraph Core ["2. Elliptic Curve Math"]
+        ADD["Point Addition<br/>(add_points.py)"]
+        MUL["Double-and-Add<br/>Scalar Multiplication<br/>(apply_double_and_add_method.py)"]
+        HASH["UTF-8 Int Encoding<br/>& SHA-256 Hashing<br/>(encoding_hashing.py)"]
+    end
+
+    subgraph Sign ["3. Signing (signeture.py)"]
+        S1["r = H(m) mod L"]
+        S2["R = r · G"]
+        S3["h = H(Rₓ + Aₓ + m) mod L"]
+        S4["s = (r + h · sk) mod L"]
+    end
+
+    subgraph Verify ["4. Verification (verification.py)"]
+        V1["P₁ = s · G"]
+        V2["P₂ = R + (h · A)"]
+        V3{"P₁ == P₂ ?"}
+    end
+
+    Params --> Core
+    HASH --> S1 --> S2 --> S3 --> S4
+    MUL --> S2
+    S4 -->|"Packet: (m, R, s)"| V1
+    S4 -->|"Packet: (m, R, s)"| V2
+    MUL --> V1
+    ADD --> V2
+    V1 --> V3
+    V2 --> V3
+    V3 -->|Yes| OK["✔ VALID"]
+    V3 -->|No| FAIL["✖ INVALID"]
+```
+---
 ## Project Structure
 ```text
 ed25519-CIPHER/
