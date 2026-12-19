@@ -13,15 +13,18 @@ A from-scratch implementation and visual network simulator of the **Ed25519 Digi
 </div>
 
 ---
-
 ## Table of Contents
 - [Alice, Hacker & Bob Interaction Flow](#alice-hacker--bob-interaction-flow)
   - [Phase 1 & 2: Setup and Signing](#phase-1--2-setup-and-signing)
   - [Phase 3: Delivery & MITM Attack Simulation](#phase-3-delivery--mitm-attack-simulation)
   - [Phase 4: Verification](#phase-4-verification)
+- [Ed25519 Cryptography Pipeline](#ed25519-cryptography-pipeline)
+- [🧮 Mathematical Foundation](#-mathematical-foundation)
+  - [Unified Point Addition Formula (`add_points.py`)](#unified-point-addition-formula-add_pointspy)
+  - [Why Verification Works](#why-verification-works)
 - [Project Structure](#project-structure)
 - [Getting Started](#getting-started)
-- [Sources](#sources)
+- [📚 References, Papers & Protocols](#-references-papers--protocols)
 
 ---
 
