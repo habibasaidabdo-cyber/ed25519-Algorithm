@@ -41,7 +41,7 @@ A from-scratch implementation and visual network simulator of the **Ed25519 Digi
 
 ---
 ###  Ed25519 Cryptography Pipeline
-This flowchart maps the exact execution pipeline across your Python modules—from curve parameters down to point addition and verification.
+This flowchart maps the exact execution pipeline across Python modules—from curve parameters down to point addition and verification.
 
 ```mermaid
 flowchart LR
