@@ -16,13 +16,13 @@ Ed25519 digital signature lab from scratch in Python with an interactive MITM si
 ## Alice, Hacker & Bob Interaction Flow
 
 ### Phase 1 & 2: Setup and Signing
-![Phase 1 and 2: Setup and Signing](assets/phase1and2.jpg)
+![Phase 1 and 2: Setup and Signing](assets/phase1and2.gif)
 
 ### Phase 3: Delivery & MITM Attack Simulation
-![Phase 3: Delivery and MITM Attack Simulation](assets/phase3.jpg)
+![Phase 3: Delivery and MITM Attack Simulation](assets/phase3.gif)
 
 ### Phase 4: Verification
-![Phase 4: Verification](assets/phase4.jpg)
+![Phase 4: Verification](assets/phase4.gif)
 
 ---
 
