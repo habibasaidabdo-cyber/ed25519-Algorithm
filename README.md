@@ -1,6 +1,18 @@
-# ed25519 CIPHER — Ed25519 Cryptography Lab
+<div align="center">
 
-Ed25519 digital signature lab from scratch in Python with an interactive MITM simulator.
+# 🔐 # ed25519 CIPHER — Ed25519 Cryptography Lab
+### *Ed25519 Cryptography Lab & Interactive Digital Signature Simulator*
+
+![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Cryptography](https://img.shields.io/badge/Curve-Twisted%20Edwards%20(Ed25519)-61AFEF?style=for-the-badge&logo=lock&logoColor=white)
+![GUI](https://img.shields.io/badge/Interface-Tkinter%20Simulator-98C379?style=for-the-badge)
+![Status](https://img.shields.io/badge/Implementation-Pure%20Python%20From%20Scratch-E5C07B?style=for-the-badge)
+
+A from-scratch implementation and visual network simulator of the **Ed25519 Digital Signature Algorithm** built on Twisted Edwards elliptic curves. Watch **Alice** sign messages, intercept and tamper with packets as a **Man-in-the-Middle (Hacker)**, and verify mathematical integrity as **Bob**.
+
+</div>
+
+---
 
 ## Table of Contents
 - [Alice, Hacker & Bob Interaction Flow](#alice-hacker--bob-interaction-flow)
