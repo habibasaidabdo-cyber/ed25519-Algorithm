@@ -80,6 +80,28 @@ flowchart LR
     V3 -->|No| FAIL["✖ INVALID"]
 ```
 ---
+## 🧮 Mathematical Foundation
+
+The lab operates over the **Twisted Edwards Curve** equivalent to Curve25519:
+
+$$-x^2 + y^2 \equiv 1 + d x^2 y^2 \pmod{p}$$
+
+Where:
+- **Prime field:** $p = 2^{255} - 19$
+- **Curve constants:** $a = -1$, $d = -\frac{121665}{121666} \bmod p$
+- **Subgroup order:** $L = 2^{252} + 27742317777372353535851937790883648493$
+
+### Unified Point Addition Formula (`add_points.py`)
+Given $P = (x_1, y_1)$ and $Q = (x_2, y_2)$:
+
+$$x_3 = \frac{x_1 y_2 + y_1 x_2}{1 + d x_1 x_2 y_1 y_2} \pmod{p}, \qquad y_3 = \frac{y_1 y_2 - a x_1 x_2}{1 - d x_1 x_2 y_1 y_2} \pmod{p}$$
+
+### Why Verification Works
+Because $s \equiv r + h \cdot sk \pmod{L}$, multiplying both sides by the base point $G$ yields:
+
+$$s \cdot G = (r + h \cdot sk) \cdot G = r \cdot G + h \cdot (sk \cdot G) = R + h \cdot A$$
+
+---
 ## Project Structure
 ```text
 ed25519-CIPHER/
