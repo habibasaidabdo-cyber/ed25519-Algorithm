@@ -120,16 +120,6 @@ ed25519-CIPHER/
     └── verification.py                      # Ed25519 signature verification
 ```
 
-| File | Purpose |
-| :--- | :--- |
-| `gui.py` | Tkinter MITM simulator interface |
-| `parameters.py` | Defines Twisted Edwards curve constants ($p = 2^{255}-19$, $a = -1$, $d$, $G$, $L$) |
-| `add_points.py` | Twisted Edwards point addition with curve assertion |
-| `apply_double_and_add_method.py` | Double-and-add scalar multiplication |
-| `encoding_hashing.py` | UTF-8 to integer encoding and SHA-256 hashing |
-| `signeture.py` | Ed25519 signature generation $(R, s)$ |
-| `verification.py` | Ed25519 signature verification ($s \cdot G == R + h \cdot A$) |
-
 ---
 
 ## Getting Started
